@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 Marketplace repository for Claude Code, Codex, and Antigravity plugins.
 
@@ -25,7 +25,7 @@ When adding or renaming a plugin:
 2. Update both marketplace manifests.
 3. Update the plugin list and installation commands in `README.md`.
 
-When changing a plugin, update its version in the Claude Code and Codex manifests.
+When changing a plugin, update its version in the Claude Code, Codex, and Antigravity manifests.
 
 When adding a CLI launcher, add it to the installer allowlist, root package files, troubleshooting guide, and its skill's command-not-found instructions.
 Keep all related shopping CLIs in `israel-shopping`; a new data source does not require a separate plugin when it serves the same user intent.
@@ -34,7 +34,7 @@ Keep all related shopping CLIs in `israel-shopping`; a new data source does not 
 
 ```bash
 claude plugin validate .
-agy plugin validate plugins/<name>
+agy plugin validate --strict plugins/<name>
 node --check installer/install-launcher.js
 npm pack --dry-run
 ```
